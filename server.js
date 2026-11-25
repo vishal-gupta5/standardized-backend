@@ -1,4 +1,4 @@
-import "dotenv/config";
+8import "dotenv/config";
 import app from "./src/app.js";
 import connectDb from "./src/common/config/db.js";
  
@@ -11,7 +11,7 @@ const start = async () => {
     );
   }); 
 }; 
-
+ 
 const PORT = process.env.PORT || 5000;
  
 start().catch((error) => {
