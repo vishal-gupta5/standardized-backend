@@ -1,4 +1,4 @@
-8import "dotenv/config";
+import "dotenv/config";
 import app from "./src/app.js";
 import connectDb from "./src/common/config/db.js";
   
