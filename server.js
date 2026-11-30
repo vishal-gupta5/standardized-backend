@@ -12,7 +12,7 @@ const start = async () => {
   }); 
 }; 
  
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5000; 
  
 start().catch((error) => {
   console.log("Error: ", error);
