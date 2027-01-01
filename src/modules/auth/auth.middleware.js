@@ -1,6 +1,6 @@
-import ApiError from "../../common/utils/api-error";
-import { generateAccessToken } from "../../common/utils/jwt.utils";
-import User from "./auth.model";
+import ApiError from "../../common/utils/api-error.js";
+import { generateAccessToken } from "../../common/utils/jwt.utils.js";
+import User from "./auth.model.js";
 
 const authenticate = async (req, res, next) => {
   let token;

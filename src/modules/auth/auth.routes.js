@@ -7,9 +7,9 @@ import { authenticate } from "./auth.middleware.js";
 
 const authRoute = Router();
 
-router.post("/register", validate(RegisterDto), controller.register);
-router.post("/login", validate(LoginDto), controller.login);
-router.post("/logout", authenticate, controller.logout);
-router.get("/me", authenticate, controller.getMe);
+authRoute.post("/register", validate(RegisterDto), controller.register);
+authRoute.post("/login", validate(LoginDto), controller.login);
+authRoute.post("/logout", authenticate, controller.logout);
+authRoute.get("/me", authenticate, controller.getMe);
 
 export default authRoute;

@@ -3,14 +3,14 @@ import mongoose from "mongoose";
 const userSchema = mongoose.Schema(
   {
     name: {
-      type: string,
+      type: String,
       trim: true,
       minlength: 2,
       maxlength: 50,
       required: [true, "Name is required!"],
     },
     email: {
-      type: string,
+      type: String,
       trim: true,
       required: [true, "Email is required!"],
       unique: true,
@@ -18,13 +18,13 @@ const userSchema = mongoose.Schema(
       lowercase: true,
     },
     password: {
-      type: string,
+      type: String,
       trim: true,
       minlength: 8,
       required: [true, "Password is required!"],
     },
     role: {
-      type: string,
+      type: String,
       enum: ["custom", "seller", "admin"],
       default: "customer",
     },
@@ -33,15 +33,15 @@ const userSchema = mongoose.Schema(
       default: false,
     },
     verificationtoken: {
-      type: string,
+      type: String,
       select: false,
     },
     refreshToken: {
-      type: string,
+      type: String,
       select: false,
     },
     resetpasswordtoken: {
-      type: string,
+      type: String,
       select: false,
     },
     resetpasswordexpire: {

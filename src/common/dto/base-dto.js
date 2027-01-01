@@ -17,3 +17,5 @@ class BaseDto {
     return { errors: null, value };
   }
 }
+
+export default BaseDto;
